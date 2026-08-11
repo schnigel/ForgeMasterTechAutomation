@@ -11,7 +11,7 @@ to turn off normally.
 - Balances **Forge**, **Power**, and **Skills, Pets & Tech** by repeated visual tier.
 - Maxes a complete tier in all three personal trees before advancing to the next tier.
 - Recognises a new tier when the opening three-node pattern repeats.
-- Never opens **Oh my god / clan tech**.
+- Never opens **clan tech**.
 - Inside a tier, processes nodes from top to bottom and left to right.
 - Maxes one node before advancing to the next node.
 - Spends only the blue/red potion currency.
